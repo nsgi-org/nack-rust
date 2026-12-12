@@ -1,0 +1,10 @@
+[package]
+name = "nack"
+version = "0.1.0"
+edition = "2024"
+description = "Rust toolkit for NSGI applications"
+repository = "https://github.com/nsgi-org/nack-rust"
+license = "MIT"
+
+[dependencies]
+nsgi = { git = "https://github.com/nsgi-org/nsgi" }
